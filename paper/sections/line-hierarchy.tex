@@ -1,36 +1,36 @@
 \section{Two hierarchies and their relative spatial origin}\label{sec:line-hierarchy}
 \subsection{The imported deterministic construction}
 Let $f_n$ be exactly the radius-one hardwired rule of
-\cite[Theorem~C and Section~3.5]{DMline}, with its unique empty symbol.
+\cite[Theorem~C and Section~6.5]{DMline}, with its unique empty symbol.
 Its literal is the true initial configuration of $U(n)$, doubled at
 successive promotions. A promotion executes one machine step.
 No external parameter reader is used. Geometry, decoding, interpreter
-and native transition are unchanged. Section~3 of that reference
-makes the finite table computable from $n$, at fixed $P,T,w$.
+and native transition are unchanged. Section~6 of that reference
+makes the finite table computable from $n$, at fixed $P,T,w$. Take $\ell_0(n)\ge\max(8192,2w+8,n+1)$. Section~6.7 of version~7.0.0 states that this family needs only \textup{(I1)--(I3)} and the native part of \textup{(I5)}; the evaluator and promotion proofs of its finite-machine supplement (\texttt{supplement/proofs/EVALUATOR-PROOF.md} in the archive of that version) are uniform in the true literal and so prove them for every \(n\). The two coordinate projections use the same rule with their own true operands; the width may depend on $n$ while the geometry and raw threshold are common.
 A logical step below means one native update.
 
 We use the following numbered statements of \cite{DMline}.
-Definition~4.1 defines $i$-sparsity by deleting one translate of
+Definition~8.1 defines $i$-sparsity by deleting one translate of
 $3w(P^{i-1},T^{i-1})$ in every $w(P^i,T^i)$ window;
-$0$-sparsity means emptiness. Lemma~4.2 gives disjoint child witnesses.
-Definition~5.1 supplies nominal and served tile observations, whose
+$0$-sparsity means emptiness. Lemma~8.2 gives disjoint child witnesses.
+Definition~9.2 supplies nominal and served tile observations, whose
 spatial support is inside the tile and whose lookahead is at most
-$T^j-1$. Proposition~5.3 gives organization for every translated grid,
+$T^j-1$. Proposition~9.4 gives organization for every translated grid,
 every history with sparse deviations, true read-only operands and
 ordinary unhalted lower ranks; in particular nominally live tiles
 with distinct geographical origins cannot overlap.
-Lemma~5.24, with six consecutive served positive inputs of one tribe
+Lemma~9.25, with six consecutive served positive inputs of one tribe
 and two prescribed positive central transitions, gives service of
 both central homes for two periods, the correct lower clock and
 address residues, and the two served prescribed upper successors.
-It assumes a fully protected $(j-1)$-sparse rank-$j$ test.
-Lemmas~6.2 and~6.3 give the halted all-start cut and ascent from any
+It assumes a fully protected $(j-1)$-sparse rank-$j$ test. Use the full buffered test at each translated query, including all lower sites and their prescribed residues.
+Lemmas~10.2 and~10.3 give the halted all-start cut and ascent from any
 live physical site to a failed centered test after a common burn-in.
-Lemma~6.4 gives the clean initialized negative-time hierarchy in the
-hardwired family. Lemma~6.5 constructs its deterministic nested tests.
+Lemma~10.4 gives the clean initialized negative-time hierarchy in the
+hardwired family. Lemma~10.5 constructs its deterministic nested tests.
 The clock witness in Theorem~C alone would not imply a count of
 stationary row laws; we need the spatial-residue conclusion of
-Lemma~5.24 and the decoder below.
+Lemma~9.25 and the decoder below.
 
 \subsection{A quantitative mark estimate}
 \begin{lemma}[Sparse tests and fixed-rank paths]\label{lem:line-sparse}
@@ -55,16 +55,16 @@ at most $C_K\exp(-c_Kh)$.
 \begin{proof}
 All tests needed here fit the stated half-sides. One-rank work is in
 a $w$-window and its collar has $\lfloor w/5\rfloor$ cells. The nested
-tests of \cite[Lemma~6.5]{DMline} have fewer than $w$ cells at their
+tests of \cite[Lemma~10.5]{DMline} have fewer than $w$ cells at their
 own scale. Cap ancestry at scale $i+1$ costs at most
 $(4T/P+4,6)$ cells before its work collar and rounding
-\cite[Lemma~6.3]{DMline}. Covering every translate of a tile through
+\cite[Lemma~10.3]{DMline}. Covering every translate of a tile through
 one point costs at most two further cells per side. All these finite
 multipliers are below $M_*$.
 
 Let $b_i$ bound failure on a full doubled box with side vector
 $2w(P^i,T^i)$. Its base bound is $b_0\le4w^2e$.
-The disjoint witnesses of \cite[Lemma~4.2]{DMline} have at most
+The disjoint witnesses of \cite[Lemma~8.2]{DMline} have at most
 $(2P+3)(2T+3)$ possible child positions, hence at most $D_*$ pairs.
 Independence on disjoint child boxes gives $b_{i+1}\le D_*b_i^2$.
 Induction yields
@@ -130,7 +130,7 @@ map at the observed site is nonconstant.
 Let $K$ be the first halted rank. Its true literal forces the protected
 strong issue to be empty on every triple, including forged input and
 work symbols; all lower ranks are ordinary. For $K\ge1$,
-\cite[Lemmas~6.2--6.3]{DMline} therefore apply literally. Their premises
+\cite[Lemmas~10.2--10.3]{DMline} therefore apply literally. Their premises
 use the native rule off deviations, the unchanged geometry and
 true hardwired operands, all of which hold here. Choose the common
 burn-in greater than twice the largest radius of the finitely many
@@ -166,7 +166,7 @@ set gives the bound for its whole common map.
 \subsection{Decoding a spatial origin}
 \begin{lemma}[Stopped descent and finite decoders]\label{lem:line-decoder}
 If $U(n)$ never halts, initialize its clean aligned hierarchy from
-\cite[Lemma~6.4]{DMline}. For every $j\ge1$, a finite space-time decoder
+\cite[Lemma~10.4]{DMline}. For every $j\ge1$, a finite space-time decoder
 at $(x,t)$, $t\ge T^j$, returns the left edge of its true rank-$j$ tile
 modulo $P^j$, except with probability at most
 \[
@@ -183,14 +183,14 @@ clean negative-time history to any forward history obeying the native
 rule off the marks. For $j\ge1$, examine all integer tiles of width
 $P^j$ and height $T^j$ containing $(x,t)$, using half-open tiles.
 Compute their finite nominal observations from
-\cite[Definition~5.1]{DMline}. Return the common left edge modulo
+\cite[Definition~9.2]{DMline}. Return the common left edge modulo
 $P^j$ if at least one is nominally live and all nominally live
 candidates have that edge; otherwise fail. The decoder is a cylinder
 function, possibly reading dates on either side of $(x,t)$.
 
 Start the geometrical ascent of tests with the entire true tile.
 Its dimensions are less than $P^{j+1}$ and $T^{j+1}/2$, as required
-by \cite[Lemma~6.5]{DMline}. For completeness, if a smaller time span
+by \cite[Lemma~10.5]{DMline}. For completeness, if a smaller time span
 is $[a,b)$ of length less than $T^k/2$, put
 $h=\lfloor a/T^k-1/2\rfloor$; it lies in
 $[(h+1/2)T^k,(h+2)T^k)$. If its spatial span is $[c,e')$ of length
@@ -206,7 +206,7 @@ All six top reads, including their lookahead at most $T^r-1$, are
 strictly before zero. The initialized past supplies their common
 tribe and both prescribed positive successors. Impose
 $(k-1)$-sparsity for these tests at $k=j+1,\ldots,r$.
-Apply \cite[Lemma~5.24]{DMline} at the top. It serves both central
+Apply \cite[Lemma~9.25]{DMline} at the top. It serves both central
 homes throughout the covering two periods with their correct child
 residues. Its two upper successors supply the actual positive
 transitions needed at the next descent. Repeating the same argument,
@@ -218,7 +218,7 @@ mutable root work data is asserted.
 For uniqueness, put the true tile, all overlapping candidates and
 their collars in one prescribed test of scale $j$. The size bound was
 checked in Lemma~\ref{lem:line-sparse}. Its $(j-1)$-sparsity implies
-$j$-sparsity. The classification of \cite[Proposition~5.3(i)]{DMline}
+$j$-sparsity. The classification of \cite[Proposition~9.4(i)]{DMline}
 excludes nominally live overlapping candidates with different spatial
 origins. In that proposition geographical origin is the full space-time
 offset modulo $(P^j,T^j)$; its shifted-child-grid argument uses both
@@ -231,7 +231,7 @@ dominated by an independent extension of the marks. This proves the
 uniform bound, and the weighted sum in Lemma~\ref{lem:line-sparse}
 proves summability. Continuing the descent through rank one instead
 of stopping gives the physical root and both residues by the explicit
-conclusion of \cite[Lemma~5.24]{DMline}, with error at most $\sum_i a_i$.
+conclusion of \cite[Lemma~9.25]{DMline}, with error at most $\sum_i a_i$.
 \end{proof}
 
 \subsection{Stationary laws with distinct relative origins}

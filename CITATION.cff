@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: |-
-  Preprint. Version 2.0.0. Text: CC BY 4.0.
-  Previous version: 1.0.0 (10.5281/zenodo.24241164).
+  Preprint. Version 2.1.0. Text: CC BY 4.0.
+  Previous version: 2.0.0 (10.5281/zenodo.24353745).
 type: software
 title: "A Rice theorem for stationary states under fixed noise"
-version: 2.0.0
+version: 2.1.0
 doi: "10.5281/zenodo.24241163"
-date-released: '2026-11-18'
+date-released: '2026-12-03'
 license: [CC-BY-4.0, MIT, Apache-2.0]
 authors: [{"family-names": "Douglas", "given-names": "Seth", "orcid": "https://orcid.org/0009-0007-4708-3252"}, {"family-names": "Mghirbi", "given-names": "Nidhal", "orcid": "https://orcid.org/0009-0005-6534-1118"}]
 keywords: ["probabilistic cellular automata", "stationary states", "undecidability", "Rice theorem", "Bragg order", "local quantum channels", "arithmetical hierarchy", "Gibbs measures", "one-dimensional systems"]

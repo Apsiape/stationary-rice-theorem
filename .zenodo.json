@@ -2,8 +2,8 @@
   "title": "A Rice theorem for stationary states under fixed noise",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "2.0.0",
-  "publication_date": "2026-11-18",
+  "version": "2.1.0",
+  "publication_date": "2026-12-03",
   "creators": [
     {
       "name": "Douglas, Seth",
@@ -29,5 +29,22 @@
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "eng",
-  "notes": "Preprint. Version 2.0.0. Theorem C is conditional on the stated source condition C_T. Not formalized in Lean. Text: CC BY 4.0. Script: MIT or Apache 2.0. Previous version: 1.0.0 (10.5281/zenodo.24241164)."
+  "notes": "Preprint. Version 2.1.0. Theorem C is conditional on the stated source condition C_T. Not formalized in Lean. Text: CC BY 4.0. Script: MIT or Apache 2.0. Previous version: 2.0.0 (10.5281/zenodo.24353745).",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24353745",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/Apsiape/stationary-rice-theorem/tree/v2.1.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24775399",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
 }

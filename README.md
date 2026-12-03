@@ -1,6 +1,6 @@
 # A Rice theorem for stationary states under fixed noise
 
-Seth Douglas and Nidhal Mghirbi. Preprint, version 2.0.0, November 2026. [Archive DOI](https://doi.org/10.5281/zenodo.24241163) (all versions); version 2.0.0: [10.5281/zenodo.24353745](https://doi.org/10.5281/zenodo.24353745)
+Seth Douglas and Nidhal Mghirbi. Preprint, version 2.1.0, December 2026. [Archive DOI](https://doi.org/10.5281/zenodo.24241163) (all versions); version 2.0.0: [10.5281/zenodo.24353745](https://doi.org/10.5281/zenodo.24353745); version 1.0.0: [10.5281/zenodo.24241164](https://doi.org/10.5281/zenodo.24241164)
 
 ## Abstract
 
@@ -19,6 +19,8 @@ Theorem numbers refer to `paper/main.pdf`. N counts the extreme translation-inva
 - **Theorems A, B and C (dimension seven, unchanged from version 1.0.0).** The Rice theorem on Z^7 for classical rules and for quantum circuits followed by whole-site depolarization; under the stated published-source condition C_T, the cuts N ≤ r and N ≥ k are Π⁰₂-complete and Σ⁰₂-complete.
 - **Theorems 13.1 and 13.2 (the decidable boundary).** A classical translation-invariant stationary law attains the noise entropy floor exactly when the deterministic rule is constant; the quantum one-site version is also proved.
 
+The theorems on the line use the hardwired hierarchy of Theorem C of the authors' classical noise diagram, version 7.0.0 ([10.5281/zenodo.24775399](https://doi.org/10.5281/zenodo.24775399)); its implementation lemmas are proved in the finite-machine supplement archived with that version.
+
 ## Archive contents
 
 - `paper/` contains the manuscript PDF, the LaTeX sources, the plain-text abstract, a strict build driver and build instructions.
@@ -28,12 +30,16 @@ Theorem numbers refer to `paper/main.pdf`. N counts the extreme translation-inva
 
 From `paper/`, run `python -B build.py` with pdfLaTeX installed. The driver disables shell escape, runs pdfLaTeX three times, and rejects warnings, unresolved references and box defects. No bibliography program or external images are required. The tested engine is MiKTeX-pdfTeX 4.23 (MiKTeX 25.12). [Build instructions](paper/README.txt)
 
+## Changes in version 2.1.0
+
+The theorems on the line now cite version 7.0.0 of the authors' classical noise diagram ([10.5281/zenodo.24775399](https://doi.org/10.5281/zenodo.24775399)), with its numbering, in place of its version 2.0.0. Section 6.7 of that version and its finite-machine supplement supply the implementation lemmas of the hardwired family used here (Section 4), and the base word width of the family is stated explicitly. No theorem statement changes from [version 2.0.0](https://doi.org/10.5281/zenodo.24353745) of this paper.
+
 ## Changes in version 2.0.0
 
 The paper adds the theorems on the line: the classical, quantum and refined Rice theorems (Theorems 3.1 to 3.3), the square-lattice Gibbs version for positive rational weights (Theorem 7.1), the necessary data on the line (Theorem 8.1) and partial degree results (Theorem 8.3). Theorems A, B and C and the other seven-dimensional results are unchanged in statement from [version 1.0.0](https://doi.org/10.5281/zenodo.24241164).
 
 ## Citation and license
 
-Douglas, Seth, and Nidhal Mghirbi (2026). *A Rice theorem for stationary states under fixed noise*. Version 2.0.0. [Archive DOI](https://doi.org/10.5281/zenodo.24241163) · [Citation metadata](CITATION.cff)
+Douglas, Seth, and Nidhal Mghirbi (2026). *A Rice theorem for stationary states under fixed noise*. Version 2.1.0. [Archive DOI](https://doi.org/10.5281/zenodo.24241163) · [Citation metadata](CITATION.cff)
 
 Paper and documentation are licensed under CC BY 4.0; the build script `paper/build.py` under MIT or Apache 2.0, at your option. [Licensing details](RIGHTS.md)
